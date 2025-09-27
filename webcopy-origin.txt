@@ -1,0 +1,68 @@
+Uri: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/icon?family=Material+Icons
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\icon
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\s\materialicons\v145\flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+Content Type: font/ttf
+
+Uri: https://neptun-4he9.onrender.com/
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\index.htm
+Content Type: text/html
+
+Uri: https://neptun-4he9.onrender.com/static/neptun.jpg
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\static\neptun.jpg
+Content Type: image/jpeg
+
+Uri: https://neptun-4he9.onrender.com/static/region_boundaries.js
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\static\region_boundaries.js
+Content Type: text/javascript
+
+Uri: https://neptun-4he9.onrender.com/static/zbir.MP4
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\static\zbir.MP4
+Content Type: video/mp4
+
+Uri: https://unpkg.com/@turf/turf@6.5.0/turf.min.js
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\@turf\turf@6.5.0\turf.min.js
+Content Type: text/javascript
+
+Uri: https://unpkg.com/leaflet@1.9.4/dist/images/layers-2x.png
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\leaflet@1.9.4\dist\images\layers-2x.png
+Content Type: image/png
+
+Uri: https://unpkg.com/leaflet@1.9.4/dist/images/layers.png
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\leaflet@1.9.4\dist\images\layers.png
+Content Type: image/png
+
+Uri: https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\leaflet@1.9.4\dist\images\marker-icon.png
+Content Type: image/png
+
+Uri: https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\leaflet@1.9.4\dist\leaflet.css
+Content Type: text/css
+
+Uri: https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
+File Name: C:\Downloaded Web Sites\neptun-4he9.onrender.com\leaflet@1.9.4\dist\leaflet.js
+Content Type: text/javascript
+
