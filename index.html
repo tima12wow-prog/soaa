@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
   <meta charset="utf-8">
-  <title>NEPTUN — Карта загроз</title>
+  <title>CERBER - карта </title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
@@ -824,85 +824,7 @@
     
   </style>
 </head>
-<body>
-  <!-- Smart Mass Attack Warning Banner -->
-  <div id="massAttackBanner" class="mass-attack-banner hidden" role="alert" aria-live="assertive">
-    <div class="ma-icon">⚠️</div>
-    <div class="ma-content">
-      <div class="ma-title">Можлива масована комбінована атака</div>
-      <div class="ma-text" id="maDynamicText">Сьогодні очікується масована комбінована атака шахедів та ракет.</div>
-      <div class="ma-meta" id="maHeuristics"></div>
-    </div>
-    <button class="ma-close" id="maClose" aria-label="Закрити">×</button>
-  </div>
-
-  <!-- Donation Banner for Military Support -->
-  <div id="donationBanner" class="donation-banner">
-    <div class="donation-close" onclick="closeDonationBanner()">×</div>
-    <div class="donation-content">
-      <div class="donation-video">
-        <video autoplay="" muted="" loop="" playsinline="">
-          <source src="static/zbir.MP4" type="video/mp4">
-        </video>
-      </div>
-      <div class="donation-info">
-        <div class="donation-title">
-          <span class="donation-icon">🇺🇦</span>
-          Підтримка ЗСУ
-        </div>
-        <div class="donation-subtitle">До нас звернулися бійці 4 ОТБ, за допомогою у відновленні КСП</div>
-        
-        <div class="donation-methods">
-          <div class="donation-method">
-            <button class="donate-btn mono" onclick="window.open('https://send.monobank.ua/jar/34BgBPrhkG', '_blank')">
-              <span class="btn-icon">🏦</span>
-              <span class="btn-text">MonoBank Банка</span>
-            </button>
-          </div>
-          
-          <div class="donation-method">
-            <button class="donate-btn card" onclick="copyToClipboard('4874100028075417', 'Номер картки скопійовано!')">
-              <span class="btn-icon">💳</span>
-              <span class="btn-text">Картка: 4874•••5417</span>
-            </button>
-          </div>
-          
-          <div class="donation-method">
-            <button class="donate-btn privat" onclick="copyToClipboard('5168745153133886', 'Номер картки ПриватБанк скопійовано!')">
-              <span class="btn-icon">🏛️</span> 
-              <span class="btn-text">ПриватБанк: 5168•••3886</span>
-            </button>
-          </div>
-          
-          <div class="donation-method">
-            <button class="donate-btn paypal" onclick="copyToClipboard('gesundheit.map@gmail.com', 'PayPal адреса скопійована!')">
-              <span class="btn-icon">💰</span>
-              <span class="btn-text">PayPal: gesundheit.map@gmail.com</span>
-            </button>
-          </div>
-        </div>
-        
-        <div class="donation-message">
-          <strong>Слава Україні! Героям Слава!</strong>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mini Donation Banner (appears after main banner is closed) -->
-  <div id="miniDonationBanner" class="mini-donation-banner hidden">
-    <div class="mini-donation-content">
-      <div class="mini-donation-icon">🇺🇦</div>
-      <div class="mini-donation-text">
-        <div class="mini-donation-title">Підтримка ЗСУ</div>
-        <div class="mini-donation-subtitle">4 ОТБ • КСП</div>
-      </div>
-      <button class="mini-donate-btn" onclick="showMainDonationBanner()">
-        <span class="mini-btn-icon">💙</span>
-      </button>
-    </div>
-  </div>
-
+  
   <style>
     .mass-attack-banner{position:fixed;top:4.25rem;left:50%;transform:translateX(-50%);width:min(960px,92%);background:linear-gradient(135deg,#581c87,#1e3a8a 48%,#0f172a);border:1px solid rgba(168,85,247,.45);border-radius:1.1rem;padding:1.05rem 1.3rem;display:flex;gap:1rem;z-index:1400;box-shadow:0 20px 50px -12px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.07) inset,0 0 0 1px rgba(147,51,234,.35);color:#f1f5f9;backdrop-filter:blur(10px) saturate(1.3);animation:maSlide .55s cubic-bezier(.4,.0,.2,1);} 
     .mass-attack-banner.hidden{display:none;}
@@ -1325,6 +1247,7 @@
       }
     }
   </style>
+  
   <style>
   /* Place search control */
   .place-search{position:absolute;top:1rem;left:50%;transform:translateX(-50%);display:flex;gap:.4rem;background:rgba(15,23,42,.78);backdrop-filter:blur(8px) saturate(1.4);padding:.55rem .8rem;border-radius:1.1rem;box-shadow:0 4px 22px -6px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);z-index:950;align-items:center;}
@@ -1371,82 +1294,7 @@
     @media (max-width:900px){ .support-fab{ right:1rem; bottom:1rem; } .comments-fab{ right:1rem; bottom:4.4rem; } }
     @media (max-width:520px){ .comments-fab{ right:1rem; bottom:4.8rem; } }
   </style>
-  <button class="support-fab" id="supportFab" aria-haspopup="dialog" aria-controls="donateModal" onclick="toggleDonate()"><i class="material-icons">volunteer_activism</i><span>Підтримати</span></button>
-  <div class="donate-modal-overlay" id="donateModal" role="dialog" aria-labelledby="donateTitle" aria-modal="true">
-    <div class="donate-modal">
-      <button class="donate-close" aria-label="Закрити" onclick="toggleDonate(false)">×</button>
-      <h3 class="donate-title" id="donateTitle"><i class="material-icons" style="font-size:22px;">favorite</i>Підтримати розробку</h3>
-      <p class="donate-sub">Ваша допомога пришвидшує розвиток точності та функцій мапи. Кожна гривня = краща аналітика загроз.</p>
-      <div class="donate-grid">
-        <div class="donate-card">
-          <div class="donate-label">Моно (UAH)</div>
-          <div class="donate-value" data-val="4441111121107290">4441 1111 2110 7290</div>
-          <div class="donate-actions">
-            <button class="btn-mini" onclick="copyDonate('4441111121107290', this)"><i class="material-icons" style="font-size:14px;">content_copy</i>Копіювати</button>
-          </div>
-        </div>
-        <div class="donate-card">
-          <div class="donate-label">Приват (UAH)</div>
-          <div class="donate-value" data-val="5168745153133886">5168 7451 5313 3886</div>
-          <div class="donate-actions">
-            <button class="btn-mini" onclick="copyDonate('5168745153133886', this)"><i class="material-icons" style="font-size:14px;">content_copy</i>Копіювати</button>
-          </div>
-        </div>
-        <div class="donate-card">
-          <div class="donate-label">Monobank Банка</div>
-          <div class="donate-value" style="font-size:.8rem;line-height:1.25;word-break:break-word;">send.monobank.ua/jar/6Vi9TVzJZQ</div>
-          <div class="donate-actions">
-            <button class="btn-mini" onclick="openJar()"><i class="material-icons" style="font-size:14px;">open_in_new</i>Відкрити</button>
-            <button class="btn-mini alt" onclick="copyDonate('https://send.monobank.ua/jar/6Vi9TVzJZQ', this)"><i class="material-icons" style="font-size:14px;">content_copy</i>Лінк</button>
-          </div>
-        </div>
-      </div>
-      <button class="jar-link-button" onclick="openJar()"><i class="material-icons">rocket_launch</i><span>Задонатити зараз</span></button>
-      <div class="donate-footer">Фінансова підтримка не створює зобов'язань. Звіти й оновлення у спільноті Telegram.</div>
-  <div class="donate-footer">Адмінмежі: OCHA FISS / SSPЕ «Картографія», COD-AB (оновл. січень 2025), CC BY-IGO. Можливі затримки перейменувань (реформа hromadas).</div>
-    </div>
-  </div>
-  <div class="copy-toast" id="copyToast">Скопійовано</div>
-  <div id="disclaimerBar" class="disclaimer-bar" role="note" aria-label="Важливе застереження" style="display:none;">
-    <div class="disclaimer-icon">!</div>
-    <div class="disclaimer-text">
-      <div><b>УВАГА:</b> Дані формуються автоматично з відкритих джерел (Telegram тощо) та можуть містити похибки. Сервіс <b>не є</b> офіційною системою оповіщення і не замінює сигналів Повітряної тривоги. Не використовуйте інформацію для коригування вогню чи розкриття позицій Сил Оборони. Завжди дотримуйтесь вказівок офіційних органів.</div>
-      <div class="disclaimer-actions">
-        <a href="#about"><span class="material-icons" style="font-size:14px;">info</span> Докладніше</a>
-        <a href="https://t.me/+zFxu_4W_ishiNjli" target="_blank" rel="noopener"><span class="material-icons" style="font-size:14px;">group</span> Спільнота</a>
-      </div>
-    </div>
-    <button class="disclaimer-close" aria-label="Закрити" onclick="hideDisclaimer()">×</button>
-  </div>
-  <div class="navbar">
-    <div class="logo">
-  <img src="static/neptun.jpg" alt="NEPTUN">
-  <span>NEPTUN</span>
-    </div>
-    <div class="nav-links">
-      <a href="#map" class="active"><i class="material-icons">map</i> Карта</a>
-      <a href="#events"><i class="material-icons">notifications</i> Події</a>
-      <a href="#about"><i class="material-icons">info</i> Інфо</a>
-    </div>
-  <div class="live-users" id="liveUsers" title="Активні відвідувачі зараз онлайн • Оновлюється кожні 5 секунд">
-    <span class="live-label">онлайн</span>
-    <span class="live-count" id="liveCount">0</span>
-    <span class="live-beta">BETA</span>
-  </div>
-  </div>
-
-  <!-- Warning Modal -->
-  <div class="modal-overlay" id="warnModal" style="display:none;">
-    <div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="warnTitle">
-      <button class="modal-close" onclick="closeWarn()" aria-label="Закрити">×</button>
-      <h3 id="warnTitle">Попередження!</h3>
-      <p>Мапу <strong>не можна використовувати</strong> в прямих трансляціях TikTok та інших соцмережах.</p>
-      <p>Використання <strong>тільки в інформативних цілях.</strong></p>
-  <p style="margin-top:.6rem;color:#fca5a5;"><strong>Увага:</strong> В разі виявлення порушення ваш тікток акаунт буде заблокований модераторами.</p>
-      <button onclick="ackWarn()">Зрозуміло</button>
-    </div>
-  </div>
-
+  
   <div class="main-content">
     <!-- Map moved to top -->
     <div class="map-card">
@@ -1489,60 +1337,6 @@
       <div class="event-list" id="eventList"></div>
     </div>
 
-    <div class="card" id="about">
-      <h2>Про систему</h2>
-      <div class="info-content">
-        <div class="info-section">
-          <h3><i class="material-icons">security</i> Призначення</h3>
-          <p>Система показує географію повідомлень про повітряні та інші загрози (ракети, БпЛА, артилерія) з відкритих джерел у режимі близькому до реального часу.</p>
-        </div>
-        <div class="info-section">
-          <h3><i class="material-icons">update</i> Оновлення</h3>
-          <p>Дані оновлюються автоматично кожну хвилину з перевірених джерел.</p>
-        </div>
-        <div class="info-section">
-          <h3><i class="material-icons">warning</i> Важливо</h3>
-          <p>Координати та типи загроз визначаються автоматично. Можливі похибки у визначенні місць.</p>
-        </div>
-        <div class="info-section">
-          <h3><i class="material-icons">code</i> Розробка</h3>
-          <p>Проєкт <a href="https://t.me/+zFxu_4W_ishiNjli" target="_blank" class="accent-link">НЕПТУН <i class="material-icons">open_in_new</i></a></p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Anonymous comments widget -->
-    <div class="comments-card" id="commentsCard" aria-label="Анонімні коментарі">
-      <div class="comments-header">
-        <span class="ch-left">
-          Коментарі <span id="commentsCount" class="comments-count"></span>
-          <button type="button" class="sound-toggle-btn" id="soundToggle" onclick="toggleSounds()" aria-label="Перемкнути звуки">🔊</button>
-        </span>
-        <button type="button" class="comments-close" id="commentsCloseBtn" aria-label="Згорнути">×</button>
-      </div>
-      <div class="chat-filters" id="chatFilters">
-        <div class="filter-group">
-          <button class="filter-btn active" data-filter="all" title="Всі коментарі">Всі</button>
-          <button class="filter-btn" data-filter="recent" title="Останні 10 хвилин">Нові</button>
-          <button class="filter-btn" data-filter="popular" title="З реакціями">Популярні</button>
-        </div>
-        <div class="search-group">
-          <input type="text" id="chatSearch" placeholder="Пошук..." maxlength="50">
-          <button id="clearSearch" class="clear-btn">×</button>
-        </div>
-      </div>
-      <div class="comments-list" id="commentsList" role="list" aria-live="polite"></div>
-      <form id="commentForm" class="comment-form" autocomplete="off" novalidate="">
-        <textarea id="commentText" maxlength="800" placeholder="Напишіть короткий коментар..." aria-label="Текст коментаря" required=""></textarea>
-        <div class="comment-actions">
-          <button type="submit" id="commentSubmit">Надіслати</button>
-          <div class="comment-hint" id="commentHint">Анонімно • без реєстрації</div>
-        </div>
-      </form>
-    </div>
-    <button id="commentsFab" class="comments-fab" aria-label="Відкрити коментарі" title="Коментарі">💬</button>
-
-  </div>
   <!-- Leaflet (OpenStreetMap) JS -->
   <script src="leaflet%401.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <!-- Turf.js for geometry operations -->
@@ -2228,11 +2022,6 @@
       }, 3000);
     }
     
-    // Donation Banner Functions
-    function closeDonationBanner() {
-      const banner = document.getElementById('donationBanner');
-      const miniBanner = document.getElementById('miniDonationBanner');
-      
       if (banner) {
         banner.style.animation = 'donationSlideOut 0.5s ease forwards';
         setTimeout(() => {
